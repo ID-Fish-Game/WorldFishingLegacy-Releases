@@ -1,9 +1,9 @@
-﻿{
-    "sha256":  "",
+{
+    "sha256":  "949DF48FC05D98250E644A315CCB0592A44AD99F59A1DDC09411E54E1B0E46B4",
     "version":  "1.0.0",
     "game":  "World Fishing Legacy",
-    "releaseNotes":  "World Fishing Legacy - Erste Version",
+    "releaseNotes":  "World Fishing Legacy - Erste Windows-Version",
     "developer":  "FishVision Studios",
     "minimumLauncherVersion":  "1.0.0",
-    "downloadUrl":  ""
+    "downloadUrl":  "https://github.com/ID-Fish-Game/WorldFishingLegacy-Releases/releases/download/v1.0.0/WorldFishingLegacy_1.0.0_Windows.zip"
 }
