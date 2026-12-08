@@ -1,9 +1,9 @@
 {
-    "sha256":  "DD6A6FF025862AEA25AFF4C940C854D659F4ED409A0D98AC4A79BE1677DCBFBE",
-    "version":  "1.0.1",
     "game":  "World Fishing Legacy",
-    "releaseNotes":  "World Fishing Legacy 1.0.1 - Windows Update",
     "developer":  "FishVision Studios",
+    "version":  "1.0.2",
     "minimumLauncherVersion":  "1.0.0",
-    "downloadUrl":  "https://github.com/ID-Fish-Game/WorldFishingLegacy-Releases/releases/download/v1.0.1/WorldFishingLegacy_1.0.1_Windows.zip"
+    "downloadUrl":  "https://github.com/ID-Fish-Game/WorldFishingLegacy-Releases/releases/download/v1.0.2/WorldFishingLegacy_1.0.2_Windows.zip",
+    "sha256":  "A53181C193EBC2F1FA807EEE2C10ACEC23CA473A19F56FA42256CDCB11A4AF2E",
+    "releaseNotes":  "World Fishing Legacy - Version 1.0.2\n\nFishVision Studios\n\nÄnderungen:\n- Überarbeitetes Hauptmenü\n- Verbesserte Schatteneffekte an den Gewässerkarten\n- Exakte Schattenausrichtung an den Kartenrändern\n- Verbesserte Darstellung der rechten Menü-Kacheln\n- Optimierte visuelle Darstellung\n- Bisherige Menüanordnung und Größen beibehalten\n\nWeitere Verbesserungen folgen."
 }
